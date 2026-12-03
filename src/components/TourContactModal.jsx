@@ -4,7 +4,7 @@ import {
   X, Phone, MessageSquare, Calendar, Car, 
   MapPin, CheckCircle2, ShieldCheck, Clock, Send, Sparkles 
 } from 'lucide-react';
-import { CLIENT_WHATSAPP_NUMBER, SECONDARY_PHONE, CONTACT_PERSON } from './BookingForm';
+import { CLIENT_WHATSAPP_NUMBER, CALL_PHONE, CONTACT_PERSON } from './BookingForm';
 import { VEHICLES } from '../data/vehicles';
 
 export default function TourContactModal({ 
@@ -280,7 +280,7 @@ export default function TourContactModal({
               </button>
 
               <a
-                href={`tel:${SECONDARY_PHONE.replace(/[^0-9+]/g, '')}`}
+                href={`tel:${CALL_PHONE.replace(/[^0-9+]/g, '')}`}
                 className="w-full sm:w-auto py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 font-extrabold text-xs uppercase tracking-wider flex items-center justify-center space-x-2 border border-slate-300 transition-all"
               >
                 <Phone className="w-3.5 h-3.5 text-[#EA580C]" />

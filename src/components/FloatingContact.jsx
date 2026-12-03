@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Phone } from 'lucide-react';
 
 const WHATSAPP_NUMBER = '919943655680';
-const CALL_NUMBER = '+919486875680';
+const CALL_NUMBER = '+919943655680';
 const WHATSAPP_MESSAGE = "Hi Mariya Travels, I'd like to enquire about a trip.";
 
 function WhatsAppIcon({ className }) {
@@ -55,7 +55,7 @@ export default function FloatingContact() {
       <FloatButton
         href={`tel:${CALL_NUMBER}`}
         label="Call Now"
-        sublabel="+91 94868 75680"
+        sublabel="+91 99436 55680"
         className="bg-gradient-to-br from-[#A82424] to-[#8B1E1E]"
         ringClassName="bg-[#8B1E1E]"
         delay={1.2}

@@ -10,7 +10,7 @@ import { VEHICLES } from '../data/vehicles';
  * CLIENT OFFICIAL CONFIGURATION - MADURAI MARIYA TRAVELS
  */
 export const CLIENT_WHATSAPP_NUMBER = '919943655680';
-export const SECONDARY_PHONE = '+91 94868 75680';
+export const CALL_PHONE = '+91 99436 55680';
 export const CONTACT_PERSON = 'S. David';
 export const OFFICE_ADDRESS = '45, Madha Kovil 3rd Street, K. Pudur, Madurai - 625007';
 export const CONTACT_EMAIL = 'maduraimariya@gmail.com'; 
@@ -99,11 +99,11 @@ export default function BookingForm({ initialVehicle, initialEstimate }) {
           {/* Quick Direct-Dial Pills */}
           <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto">
             <a
-              href="tel:+919486875680"
+              href="tel:+919943655680"
               className="w-full sm:w-auto justify-center inline-flex items-center space-x-1.5 px-4 py-2 rounded-full bg-white hover:bg-slate-100 border border-slate-300 text-slate-950 font-extrabold text-[11px] uppercase tracking-wider shadow-sm hover:scale-105 transition-all"
             >
               <Phone className="w-3.5 h-3.5 text-[#8B1E1E]" />
-              <span>Call: 94868 75680</span>
+              <span>Call: 99436 55680</span>
             </a>
           </div>
         </div>
@@ -323,28 +323,15 @@ export default function BookingForm({ initialVehicle, initialEstimate }) {
 
               {/* Clean Borderless Divided Contact Rows (Zero Boxes) */}
               <div className="divide-y divide-stone-200/80 border-t border-b border-stone-200/80">
-                {/* Phone 1 */}
+                {/* Phone */}
                 <div className="flex items-center space-x-3 py-2.5">
                   <div className="w-8 h-8 rounded-full bg-amber-100 text-[#8B1E1E] flex items-center justify-center shrink-0">
                     <Phone className="w-3.5 h-3.5" />
                   </div>
                   <div>
-                    <span className="text-[9px] uppercase tracking-wider text-slate-500 font-bold block">Primary & WhatsApp</span>
+                    <span className="text-[9px] uppercase tracking-wider text-slate-500 font-bold block">Call & WhatsApp</span>
                     <a href="tel:+919943655680" className="block text-sm font-numeric font-bold text-slate-950 hover:text-[#8B1E1E] transition-colors">
                       +91 99436 55680
-                    </a>
-                  </div>
-                </div>
-
-                {/* Phone 2 */}
-                <div className="flex items-center space-x-3 py-2.5">
-                  <div className="w-8 h-8 rounded-full bg-stone-200/70 text-slate-700 flex items-center justify-center shrink-0">
-                    <Phone className="w-3.5 h-3.5" />
-                  </div>
-                  <div>
-                    <span className="text-[9px] uppercase tracking-wider text-slate-500 font-bold block">Secondary Hotline</span>
-                    <a href="tel:+919486875680" className="block text-sm font-numeric font-bold text-slate-950 hover:text-[#8B1E1E] transition-colors">
-                      +91 94868 75680
                     </a>
                   </div>
                 </div>

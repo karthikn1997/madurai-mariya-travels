@@ -83,7 +83,7 @@ export default function Footer() {
                 <span>WhatsApp Us</span>
               </a>
               <a
-                href="tel:+919486875680"
+                href="tel:+919943655680"
                 className="flex-1 md:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 sm:px-6 rounded-full bg-[#F5B800] hover:bg-[#e0a800] text-slate-950 font-black text-xs sm:text-sm md:!text-[15px] shadow-lg shadow-black/20 transition-colors"
               >
                 <Phone className="w-4 h-4 md:w-5 md:h-5" />
@@ -172,8 +172,9 @@ export default function Footer() {
                     +91 99436 55680{' '}
                     <span className="text-[9px] sm:text-[11px] md:!text-[12px] text-[#25D366] font-black font-sans">(WhatsApp)</span>
                   </a>
-                  <a href="tel:+919486875680" className="block text-white hover:text-[#F5B800] transition-colors">
-                    +91 94868 75680
+                  <a href="tel:+919943655680" className="block text-white hover:text-[#F5B800] transition-colors">
+                    +91 99436 55680{' '}
+                    <span className="text-[9px] sm:text-[11px] md:!text-[12px] text-[#F5B800] font-black font-sans">(Call)</span>
                   </a>
                 </div>
               </div>

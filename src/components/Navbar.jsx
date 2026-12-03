@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronRight, Phone, MessageCircle, Instagram } from 'lucide-react';
-import { CLIENT_WHATSAPP_NUMBER, SECONDARY_PHONE, INSTAGRAM_URL } from './BookingForm';
+import { CLIENT_WHATSAPP_NUMBER, CALL_PHONE, INSTAGRAM_URL } from './BookingForm';
 
 export default function Navbar({ onBookClick }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -50,12 +50,12 @@ export default function Navbar({ onBookClick }) {
               </a>
 
               <a
-                href={`tel:${SECONDARY_PHONE.replace(/[^0-9+]/g, '')}`}
+                href={`tel:${CALL_PHONE.replace(/[^0-9+]/g, '')}`}
                 className="hidden md:flex items-center space-x-1.5 text-white/90 hover:text-[#F5B800] transition-colors"
                 title="Call Mariya Travels"
               >
                 <Phone className="w-3 h-3 text-[#F5B800] shrink-0" />
-                <span className="font-numeric font-bold tracking-wide">+91 94868 75680</span>
+                <span className="font-numeric font-bold tracking-wide">+91 99436 55680</span>
               </a>
             </div>
 

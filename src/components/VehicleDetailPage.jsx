@@ -333,7 +333,7 @@ export default function VehicleDetailPage({ vehicle, onBack, onBookNow }) {
                   <span>Instant Quote</span>
                 </button>
                 <a
-                  href="tel:+919486875680"
+                  href="tel:+919943655680"
                   className="justify-center px-4 py-3.5 rounded-xl bg-slate-950 hover:bg-[#8B1E1E] text-white font-black text-xs uppercase tracking-wider flex items-center space-x-2 shadow-md transition-colors whitespace-nowrap"
                 >
                   <Phone className="w-4 h-4 text-[#F5B800] shrink-0" />
@@ -417,11 +417,11 @@ export default function VehicleDetailPage({ vehicle, onBack, onBookNow }) {
             </button>
 
             <a
-              href="tel:+919486875680"
+              href="tel:+919943655680"
               className="px-5 py-3 rounded-full bg-white text-slate-950 hover:bg-amber-50 font-black text-xs uppercase tracking-wider flex items-center space-x-2 shadow-md transition-colors"
             >
               <Phone className="w-4 h-4 text-[#8B1E1E]" />
-              <span>Call: 94868 75680</span>
+              <span>Call: 99436 55680</span>
             </a>
 
             <button
